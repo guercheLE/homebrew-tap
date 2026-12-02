@@ -2,28 +2,28 @@
 class Axon < Formula
   desc "Semantic code intelligence for AI agents and humans"
   homepage "https://guerchele.github.io/axon-releases"
-  version "5.5.0"
+  version "5.5.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.0/axon-aarch64-apple-darwin.tar.gz"
-      sha256 "2a2d9a27379026c2af8d4bf0d8ab93e4105176d59d906dac6a16eccbf05903b0"
+      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.1/axon-aarch64-apple-darwin.tar.gz"
+      sha256 "96ef0af2b28ba18590c88d5e1f12deafa98d8a7558f412fdcda1caa1ed5b95fb"
     end
     on_intel do
-      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.0/axon-x86_64-apple-darwin.tar.gz"
-      sha256 "388f62ff2b530649b4b17cdcfbb8fdcde540c5c1fcecd3ddf6bbea0f5c205358"
+      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.1/axon-x86_64-apple-darwin.tar.gz"
+      sha256 "ccf7ae61e2631a28cb18fc89cfb1caa39c97e51dd42a97d34f420057c6719ec2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.0/axon-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0a1848802fa125f75f995352feb711894d571dae458488a0757cbae3c1ed8a71"
+      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.1/axon-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "36f2cccbada4f9965ab317a8f7a0c8958a25e8cba086acb808d6b92514fd315e"
     end
     on_intel do
-      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.0/axon-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7de148711f81cd9691b9ce9a84e46544f74d1b169734bf6c06bb5224ee191be6"
+      url "https://github.com/guercheLE/axon-releases/releases/download/v5.5.1/axon-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c881712d54fdfe530ae530ed42d66e1cb7f5036ae17c12b3beb1b66eadbff1a6"
     end
   end
 
